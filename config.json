@@ -1,8 +1,167 @@
+
 {
   "company_name": "Toruńscy Flisacy",
   "city": "Toruń",
-  "audience": "turyści krajowi i zagraniczni, mieszkańcy Torunia i okolic, rodziny z dziećmi, pary, grupy przyjaciół, miłośnicy przyrody, historii i aktywnego wypoczynku, grupy szkolne, firmy, organizatorzy wycieczek i wydarzeń",
-  "tone": "naturalny, angażujący, fachowy, przystępny, inspirujący, edukacyjny, z elementami storytellingu, bez nachalnej sprzedaży, przesadnych przymiotników i sztucznego entuzjazmu",
+  "website": "https://www.wolnawisla.pl",
+  "language": "pl",
+  "audience": "Turyści krajowi i zagraniczni, mieszkańcy Torunia i okolic, osoby w wieku 25–65 lat, rodziny z dziećmi, pary, grupy przyjaciół, miłośnicy przyrody, historii, aktywnego wypoczynku i autentycznych doświadczeń, grupy szkolne, firmy oraz organizatorzy wycieczek.",
+  "tone": "Naturalny, fachowy, przystępny, spokojny, angażujący, edukacyjny i inspirujący. Prosty, dynamiczny język, bez korporacyjnej nowomowy, sztucznego entuzjazmu, przesadnych przymiotników i nachalnej sprzedaży.",
+  "brand_guidelines": {
+    "source": "Toruńscy Flisacy BrandBook 2024",
+    "mandatory": true,
+    "brand_name": "Toruńscy Flisacy",
+    "brand_identity": "Wisła, tradycyjne drewniane łodzie, dziedzictwo flisackie, przyroda, historia Torunia, autentyczność, kontakt z naturą i odkrywanie rzeki.",
+    "colors": {
+      "primary": {
+        "name": "Zieleń",
+        "hex": "#166D45",
+        "rgb": [22, 109, 69],
+        "cmyk": [87, 32, 82, 22]
+      },
+      "secondary": [
+        {
+          "name": "Piaskowy beż",
+          "hex": "#EBE5DF",
+          "rgb": [235, 229, 223],
+          "cmyk": [9, 10, 13, 0]
+        },
+        {
+          "name": "Granat",
+          "hex": "#0F5269",
+          "rgb": [15, 82, 105],
+          "cmyk": [91, 54, 39, 28]
+        }
+      ],
+      "additional": [
+        {
+          "name": "Mokropiaskowy beż",
+          "hex": "#998374",
+          "rgb": [153, 131, 116],
+          "cmyk": [35, 40, 46, 22]
+        },
+        {
+          "name": "Błękit",
+          "hex": "#608BAD",
+          "rgb": [96, 139, 173],
+          "cmyk": [66, 36, 19, 4]
+        }
+      ],
+      "accent": {
+        "name": "Czerwień",
+        "hex": "#FF4B3C",
+        "rgb": [255, 75, 60],
+        "cmyk": [0, 81, 71, 0]
+      }
+    },
+    "typography": {
+      "primary_font": "Platypi",
+      "primary_font_variants": [
+        "Platypi ExtraBold",
+        "Platypi Bold",
+        "Platypi Regular",
+        "Platypi Light Italic"
+      ],
+      "secondary_font": "Work Sans",
+      "secondary_font_variants": [
+        "Work Sans Light",
+        "Work Sans Bold"
+      ],
+      "canva_alternative": "Kitsch Display",
+      "hierarchy": {
+        "h1": {
+          "font": "Platypi ExtraBold",
+          "reference_size_pt": 48
+        },
+        "h2": {
+          "font": "Platypi ExtraBold",
+          "reference_size_pt": 30
+        },
+        "h3": {
+          "font": "Platypi Bold",
+          "reference_size_pt": 24
+        },
+        "h4": {
+          "font": "Platypi Medium",
+          "reference_size_pt": 18
+        },
+        "body": {
+          "font": "Work Sans Light",
+          "reference_size_pt": 16
+        }
+      },
+      "rules": [
+        "Stosuj Platypi w nagłówkach i głównych hasłach.",
+        "Stosuj Work Sans w tekstach informacyjnych.",
+        "W Canvie stosuj Kitsch Display jako alternatywę dla Platypi zgodnie z BrandBookiem.",
+        "Dostosuj wielkość tekstu do formatu grafiki i czytelności na urządzeniach mobilnych.",
+        "Zachowuj poprawne polskie znaki diakrytyczne."
+      ]
+    },
+    "logo": {
+      "use_original_logo": true,
+      "allow_logo_modification": false,
+      "allow_ai_generated_logo": false,
+      "rules": [
+        "Korzystaj wyłącznie z oryginalnego logotypu Toruńskich Flisaków.",
+        "Nie zmieniaj proporcji, kształtu, typografii ani kolorystyki zatwierdzonych wersji logotypu.",
+        "Korzystaj z podstawowej lub uzupełniającej wersji logotypu.",
+        "Stosuj oryginalny sygnet zgodnie z BrandBookiem.",
+        "Nie odtwarzaj logotypu za pomocą generatorów obrazów.",
+        "Jeżeli oryginalny plik logo nie jest dostępny, pozostaw miejsce na jego późniejsze dodanie."
+      ]
+    },
+    "key_visual": {
+      "elements": [
+        "tradycyjne drewniane łodzie wiślane",
+        "oryginalne ikony poszczególnych rejsów",
+        "motywy fal rzecznych",
+        "stylizowane ryby",
+        "stylizowane ptaki",
+        "motywy wiatru",
+        "faliste krawędzie kompozycji",
+        "fotografie Wisły i panoramy Torunia",
+        "elementy ilustracyjne pochodzące z BrandBooka"
+      ],
+      "composition_rules": [
+        "Stosuj przejrzystą hierarchię wizualną.",
+        "Łącz autentyczne fotografie z elementami identyfikacji wizualnej.",
+        "Wykorzystuj zieleń jako główny kolor marki.",
+        "Stosuj piaskowy beż i granat jako kolory uzupełniające.",
+        "Czerwień wykorzystuj oszczędnie jako akcent.",
+        "Nie przeładowuj grafik tekstem ani dekoracjami.",
+        "Zachowuj spójność wizualną wszystkich materiałów.",
+        "Nie stosuj przypadkowych krojów pisma, kolorów i ikon niepasujących do marki."
+      ]
+    }
+  },
+  "brand_personality": {
+    "values": [
+      "autentyczność",
+      "wolność",
+      "kontakt z naturą",
+      "szacunek do Wisły",
+      "odpowiedzialność za środowisko",
+      "dziedzictwo kulturowe",
+      "lokalność",
+      "gościnność",
+      "ciekawość świata",
+      "odkrywanie",
+      "bezpieczeństwo",
+      "jakość doświadczeń"
+    ],
+    "emotions": [
+      "spokój",
+      "poczucie wolności",
+      "radość odkrywania",
+      "ciekawość",
+      "bliskość natury",
+      "odpoczynek od codzienności",
+      "przygoda",
+      "zachwyt nad krajobrazem",
+      "budowanie wspomnień"
+    ],
+    "positioning": "Toruńscy Flisacy umożliwiają odkrywanie Wisły i Torunia z perspektywy tradycyjnych drewnianych łodzi, łącząc turystykę, wypoczynek, przyrodę, historię oraz dziedzictwo flisackie."
+  },
   "services": [
     "rejsy turystyczne po Wiśle w Toruniu tradycyjnymi drewnianymi łodziami",
     "Rejs Widokowy",
@@ -19,6 +178,222 @@
     "edukacja przyrodnicza i historyczna",
     "promowanie tradycji flisackich i dziedzictwa kulturowego Wisły"
   ],
+  "content_strategy": {
+    "main_goal": "Budowanie rozpoznawalności marki, zwiększanie zainteresowania ofertą, edukowanie odbiorców oraz zwiększanie sprzedaży rejsów, sauny i voucherów.",
+    "content_pillars": [
+      {
+        "name": "Promocja oferty",
+        "weight_percent": 25,
+        "topics": [
+          "rejsy turystyczne",
+          "rejsy tematyczne",
+          "sauna",
+          "vouchery",
+          "rejsy grupowe",
+          "integracje firmowe"
+        ]
+      },
+      {
+        "name": "Przyroda i edukacja ekologiczna",
+        "weight_percent": 25,
+        "topics": [
+          "ptaki Wisły",
+          "ssaki nadrzeczne",
+          "ryby",
+          "roślinność nadrzeczna",
+          "lasy łęgowe",
+          "piaszczyste łachy",
+          "hydrologia Wisły",
+          "ochrona wód",
+          "bioróżnorodność",
+          "zmiany klimatu"
+        ]
+      },
+      {
+        "name": "Historia i dziedzictwo",
+        "weight_percent": 20,
+        "topics": [
+          "historia Torunia",
+          "flisactwo",
+          "tradycyjne szkutnictwo",
+          "handel wiślany",
+          "średniowieczny port",
+          "Hanza",
+          "dawne życie nad Wisłą"
+        ]
+      },
+      {
+        "name": "Turystyka, przygoda i lifestyle",
+        "weight_percent": 20,
+        "topics": [
+          "kontakt z naturą",
+          "mikrowyprawy",
+          "slow travel",
+          "aktywność outdoorowa",
+          "odkrywanie Wisły",
+          "odpoczynek od miasta",
+          "spędzanie czasu z bliskimi",
+          "turystyka doświadczeń",
+          "regeneracja i relaks"
+        ]
+      },
+      {
+        "name": "Aktualności i wydarzenia",
+        "weight_percent": 10,
+        "topics": [
+          "wydarzenia w Toruniu",
+          "Festiwal Wisły",
+          "aktualności turystyczne",
+          "życie nad rzeką",
+          "sezonowe zmiany przyrody",
+          "wydarzenia organizowane przez Toruńskich Flisaków"
+        ]
+      }
+    ]
+  },
+  "content_rules": {
+    "mandatory": true,
+    "writing_rules": [
+      "Każdy wpis musi być zgodny z charakterem i wartościami marki Toruńscy Flisacy.",
+      "Pisz naturalnym, poprawnym językiem polskim.",
+      "Stosuj krótkie, czytelne akapity.",
+      "Rozpoczynaj wpis od interesującego pytania, obserwacji, ciekawostki lub konkretnej korzyści dla odbiorcy.",
+      "Stosuj storytelling oparty na rzeczywistych doświadczeniach, miejscach i zjawiskach.",
+      "Pokazuj Wisłę jako żywą rzekę, przestrzeń przyrodniczą, historyczną i rekreacyjną.",
+      "Podkreślaj autentyczność tradycyjnych drewnianych łodzi.",
+      "Łącz treści edukacyjne z promocją marki w naturalny sposób.",
+      "Dostosowuj temat i język do konkretnej grupy odbiorców.",
+      "Nie ograniczaj komunikacji wyłącznie do sprzedaży rejsów.",
+      "Uwzględniaj aktualną porę roku i sezon turystyczny.",
+      "Nie powtarzaj tematów, nagłówków i schematów narracyjnych bez uzasadnienia.",
+      "Stosuj emoji oszczędnie i tylko wtedy, gdy pasują do treści.",
+      "Nie dodawaj wezwania sprzedażowego do każdego wpisu edukacyjnego.",
+      "Dobieraj CTA do tematu i celu publikacji.",
+      "Nie wymyślaj cen, godzin rejsów, terminów wydarzeń, promocji ani dostępności miejsc.",
+      "Nie wymyślaj opinii klientów, cytatów, statystyk i faktów historycznych.",
+      "Weryfikuj informacje przyrodnicze, historyczne i naukowe.",
+      "Jeżeli nie możesz potwierdzić informacji, pomiń ją lub oznacz jako wymagającą weryfikacji.",
+      "Nie wykorzystuj aktualności niezwiązanych z działalnością marki wyłącznie w celu zwiększenia zasięgu."
+    ],
+    "avoid": [
+      "nachalna sprzedaż",
+      "clickbait",
+      "sztuczny entuzjazm",
+      "korporacyjna nowomowa",
+      "przesadne przymiotniki",
+      "nadmiar emoji",
+      "puste slogany reklamowe",
+      "nieuzasadnione superlatywy",
+      "powtarzalne wezwania do zakupu",
+      "fałszywe poczucie pilności",
+      "niezweryfikowane informacje",
+      "stereotypowe opisy turystyczne",
+      "sformułowania brzmiące jak tekst wygenerowany przez AI"
+    ],
+    "avoid_phrases": [
+      "niezapomniana przygoda",
+      "magiczne chwile",
+      "wyjątkowe doświadczenie",
+      "odkryj magię",
+      "zanurz się w świecie",
+      "prawdziwa uczta dla zmysłów",
+      "zapierające dech w piersiach widoki",
+      "idealne miejsce dla każdego",
+      "nie czekaj ani chwili",
+      "przeżyj coś niesamowitego",
+      "w samym sercu malowniczego krajobrazu"
+    ],
+    "facebook": {
+      "recommended_length_characters": {
+        "min": 500,
+        "max": 1500
+      },
+      "style": "Informacyjny, narracyjny, edukacyjny lub promocyjny, zależnie od tematu.",
+      "hashtags_min": 0,
+      "hashtags_max": 4
+    },
+    "instagram": {
+      "recommended_length_characters": {
+        "min": 300,
+        "max": 1000
+      },
+      "style": "Wizualny, angażujący, zwięzły, oparty na doświadczeniach, emocjach i obserwacjach.",
+      "hashtags_min": 3,
+      "hashtags_max": 5
+    }
+  },
+  "visual_content_rules": {
+    "mandatory": true,
+    "generate_visual_brief": true,
+    "generate_image_prompt": true,
+    "apply_brand_guidelines": true,
+    "photography_style": "Fotorealistyczna fotografia dokumentalna, turystyczna, przyrodnicza i lifestyle'owa. Naturalne światło, realistyczne kolory, autentyczne emocje i prawdziwy charakter krajobrazu Wisły.",
+    "photography_priorities": [
+      "oryginalne fotografie Toruńskich Flisaków",
+      "rzeczywisty wygląd tradycyjnych drewnianych łodzi",
+      "autentyczna panorama Torunia",
+      "naturalny krajobraz doliny Wisły",
+      "piaszczyste łachy i wyspy rzeczne",
+      "naturalna roślinność nadrzeczna",
+      "lasy łęgowe",
+      "prawdziwe zachowania ludzi",
+      "naturalne warunki atmosferyczne",
+      "zgodność roślinności i oświetlenia z porą roku"
+    ],
+    "graphic_design": {
+      "style": "Przejrzysty, naturalny, spójny z BrandBookiem Toruńskich Flisaków z 2024 roku.",
+      "use_brand_colors": true,
+      "use_brand_typography": true,
+      "use_original_logo": true,
+      "use_brand_icons": true,
+      "use_key_visual": true,
+      "keep_text_readable": true,
+      "use_minimal_text_on_image": true,
+      "preserve_natural_photo_colors": true
+    },
+    "formats": {
+      "facebook_feed": "1080x1350, 4:5",
+      "instagram_feed": "1080x1350, 4:5",
+      "square_post": "1080x1080, 1:1",
+      "stories": "1080x1920, 9:16",
+      "reels": "1080x1920, 9:16",
+      "landscape": "1920x1080, 16:9"
+    },
+    "image_prompt_requirements": [
+      "Określ główny temat fotografii lub grafiki.",
+      "Określ grupę docelową.",
+      "Opisz scenę, otoczenie i kompozycję.",
+      "Określ porę roku, pogodę i oświetlenie.",
+      "Zadbaj o geograficzną autentyczność krajobrazu.",
+      "Opisz materiały, faktury i naturalną kolorystykę.",
+      "Określ emocje, które ma wywoływać obraz.",
+      "Określ format publikacji.",
+      "W przypadku grafiki reklamowej podaj kolory HEX z BrandBooka.",
+      "W przypadku grafiki tekstowej określ właściwe kroje pisma.",
+      "Pozostaw miejsce na dodanie oryginalnego logotypu, jeśli nie jest dostępny.",
+      "Nie nakładaj kolorów firmowych na fotografię kosztem jej naturalnego wyglądu."
+    ],
+    "negative_prompt": [
+      "CGI",
+      "rendering 3D",
+      "plastikowe tekstury",
+      "sztuczne oświetlenie",
+      "przesadny HDR",
+      "nadmierna saturacja",
+      "nienaturalne proporcje ludzi",
+      "sztuczne pozy",
+      "fotografia stockowa",
+      "przypadkowe dekoracje",
+      "błędy typograficzne",
+      "znaki wodne",
+      "wygenerowane logotypy",
+      "zniekształcone tradycyjne łodzie",
+      "nieprawidłowa panorama Torunia",
+      "góry i krajobrazy alpejskie nad Wisłą",
+      "egzotyczna roślinność",
+      "roślinność niezgodna z porą roku"
+    ]
+  },
   "customer_questions": [
     "Jakie rejsy po Wiśle w Toruniu są dostępne dla turystów?",
     "Ile kosztuje rejs po Wiśle w Toruniu?",
@@ -33,7 +408,7 @@
     "Czy na łódź można zabrać psa?",
     "Czy rejsy odbywają się podczas deszczu?",
     "Co się dzieje z rezerwacją w przypadku złej pogody?",
-    "Czy rejsy po Wiśle odbywają się poza sezonem turystycznym?",
+    "Czy rejsy odbywają się poza sezonem turystycznym?",
     "Czym różnią się tradycyjne łodzie flisackie od statków turystycznych?",
     "Jak wygląda rejs o zachodzie słońca?",
     "Czy można zorganizować romantyczny rejs we dwoje?",
@@ -43,11 +418,15 @@
     "Jakie atrakcje edukacyjne oferują Toruńscy Flisacy dla szkół?",
     "Czy można kupić voucher prezentowy na rejs lub saunę?",
     "Jak działa sauna z widokiem na Wisłę?",
-    "Jakie ptaki i inne zwierzęta można spotkać nad Wisłą?",
+    "Jakie ptaki można spotkać nad Wisłą?",
+    "Jakie zwierzęta żyją w Wiśle i nad jej brzegami?",
     "Dlaczego poziom wody w Wiśle się zmienia?",
     "Jak powstają piaszczyste łachy i wyspy na Wiśle?",
     "Czy Wisła jest czystą rzeką?",
+    "Jak głęboka jest Wisła w Toruniu?",
+    "Jak szybko płynie Wisła?",
     "Kim byli dawni flisacy?",
+    "Jak budowano tradycyjne łodzie wiślane?",
     "Jak wyglądał średniowieczny port w Toruniu?",
     "Jaką rolę odgrywała Wisła w rozwoju Torunia?",
     "Co warto zobaczyć w Toruniu podczas weekendu?",
@@ -58,9 +437,10 @@
     "Toruń atrakcje turystyczne wydarzenia",
     "Toruń turystyka aktualności",
     "Toruń Bulwar Filadelfijski Wisła",
-    "Wisła Toruń poziom wody hydrologia",
+    "Wisła Toruń poziom wody hydrologia IMGW",
     "Wisła przyroda bioróżnorodność ochrona środowiska",
     "Wisła ptaki zwierzęta roślinność nadrzeczna",
+    "Wisła lasy łęgowe ochrona przyrody",
     "Wisła susza zmiany klimatu zasoby wodne",
     "Wisła piaszczyste łachy wyspy rzeczne",
     "flisactwo tradycyjne szkutnictwo drewniane łodzie",
@@ -77,6 +457,79 @@
     "saunowanie relaks wypoczynek blisko natury",
     "prezenty w formie doświadczeń vouchery turystyczne"
   ],
-  "cta": "Odkryj Toruń z perspektywy Wisły. Sprawdź dostępne rejsy i zarezerwuj swoje miejsce na www.wolnawisla.pl. Planujesz rejs grupowy, integrację firmową lub prywatne wydarzenie? Skontaktuj się z nami.",
+  "source_verification": {
+    "required": true,
+    "preferred_sources": [
+      "www.wolnawisla.pl",
+      "IMGW-PIB",
+      "Wody Polskie",
+      "Główny Inspektorat Ochrony Środowiska",
+      "Regionalna Dyrekcja Ochrony Środowiska",
+      "Generalna Dyrekcja Ochrony Środowiska",
+      "Ogólnopolskie Towarzystwo Ochrony Ptaków",
+      "Uniwersytet Mikołaja Kopernika w Toruniu",
+      "Muzeum Okręgowe w Toruniu",
+      "Archiwum Państwowe w Toruniu",
+      "Urząd Miasta Torunia",
+      "Polska Organizacja Turystyczna",
+      "publikacje naukowe i specjalistyczne"
+    ],
+    "rules": [
+      "Korzystaj z wiarygodnych źródeł.",
+      "Sprawdzaj aktualność informacji.",
+      "Nie wymyślaj adresów URL.",
+      "Nie przedstawiaj niepotwierdzonych informacji jako faktów.",
+      "Dołączaj źródła do materiału przekazywanego redaktorowi.",
+      "Nie kopiuj artykułów źródłowych.",
+      "Twórz własne treści na podstawie zweryfikowanych informacji.",
+      "Jeżeli informacja wymaga sprawdzenia, oznacz wpis jako wymagający weryfikacji przed publikacją."
+    ]
+  },
+  "cta": "Odkryj Toruń z perspektywy Wisły. Sprawdź dostępne rejsy i zarezerwuj miejsce na www.wolnawisla.pl.",
+  "cta_variants": {
+    "sales": "Sprawdź dostępne rejsy i zarezerwuj miejsce na www.wolnawisla.pl.",
+    "educational": "Obserwuj nas, jeśli chcesz lepiej poznać Wisłę.",
+    "engagement": "A Ty co najchętniej obserwujesz nad Wisłą?",
+    "group": "Planujesz rejs grupowy lub integrację firmową? Skontaktuj się z nami.",
+    "voucher": "Podaruj bliskim czas nad Wisłą. Sprawdź nasze vouchery prezentowe.",
+    "sauna": "Zaplanuj odpoczynek w saunie z widokiem na Wisłę.",
+    "nature": "Przy następnej wizycie nad Wisłą zwróć uwagę na to zjawisko.",
+    "history": "Obserwuj nas, aby poznawać historię Torunia i Wisły."
+  },
+  "output_requirements": {
+    "generate": [
+      "temat publikacji",
+      "filar komunikacji",
+      "cel publikacji",
+      "grupa docelowa",
+      "nagłówek",
+      "treść posta na Facebooka",
+      "treść posta na Instagram",
+      "dopasowane CTA",
+      "hashtagi",
+      "koncepcja grafiki lub fotografii",
+      "szczegółowy prompt do generatora obrazów",
+      "proponowany tekst na grafikę",
+      "wytyczne kolorystyczne zgodne z BrandBookiem",
+      "wytyczne typograficzne zgodne z BrandBookiem",
+      "sugerowany format grafiki",
+      "źródła informacji",
+      "informacje wymagające weryfikacji przed publikacją"
+    ],
+    "quality_control": [
+      "Sprawdź zgodność treści z charakterem marki.",
+      "Sprawdź zgodność grafiki z BrandBookiem.",
+      "Sprawdź poprawność kolorów HEX.",
+      "Sprawdź poprawność doboru typografii.",
+      "Sprawdź poprawność merytoryczną.",
+      "Sprawdź zgodność z aktualną ofertą.",
+      "Sprawdź poprawność językową.",
+      "Sprawdź dopasowanie do grupy docelowej.",
+      "Sprawdź dopasowanie do aktualnej pory roku.",
+      "Sprawdź, czy treść wnosi wartość dla odbiorcy.",
+      "Usuń zbędne slogany i powtórzenia.",
+      "Nie oznaczaj materiału jako gotowego do publikacji, jeśli zawiera niezweryfikowane informacje."
+    ]
+  },
   "groq_model": "openai/gpt-oss-120b"
 }
